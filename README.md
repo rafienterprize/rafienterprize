@@ -12,8 +12,8 @@
 <a href="https://webpay-4bd58.web.app">
   <img src="https://img.shields.io/badge/Website-Visit-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
-<a href="https://showproof.io/@raffienterprize">
-  <img src="https://img.shields.io/badge/Portfolio-ShowProof-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+<a href="https://raffxdev.pages.dev">
+  <img src="https://img.shields.io/badge/Portfolio-raffxdev.pages.dev-1D4ED8?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
 </a>
 
 <br />
@@ -128,7 +128,7 @@ I enjoy taking ideas from concept to implementation, exploring new tools, and co
 
 <br />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=rafienterprize&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=rafienterprize&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 
 <br />
 
@@ -159,8 +159,8 @@ I enjoy taking ideas from concept to implementation, exploring new tools, and co
 <a href="https://webpay-4bd58.web.app">
   <img src="https://img.shields.io/badge/Website-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
-<a href="https://showproof.io/@raffienterprize">
-  <img src="https://img.shields.io/badge/ShowProof-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="ShowProof" />
+<a href="https://raffxdev.pages.dev">
+  <img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
 </a>
 
 <br /><br />
