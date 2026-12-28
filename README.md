@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B70,100:06B6D4&height=190&section=header&text=RAFXDEV&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descAlignY=60&descSize=16" width="100%" alt="RAFXDEV header" />
+<img src="https://raffxdev.pages.dev/images/github-header.svg" width="100%" alt="RAFXDEV Neubrutalism header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+digital+experiences;TypeScript+%7C+Go+%7C+Dart;Web+%7C+Mobile+%7C+Backend+%7C+IoT;Always+learning.+Always+building." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1100&color=D9FF58&center=true&vCenter=true&width=650&lines=Building+useful+digital+experiences;TypeScript+%7C+Go+%7C+Dart;Web+%7C+Mobile+%7C+Backend+%7C+IoT;Always+learning.+Always+building." alt="Animated introduction" />
 
 <br />
 
 <a href="https://github.com/rafienterprize">
-  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  <img src="https://img.shields.io/badge/GitHub-Profile-171717?style=for-the-badge&logo=github&logoColor=D9FF58" alt="GitHub profile" />
 </a>
 <a href="https://webpay-4bd58.web.app">
-  <img src="https://img.shields.io/badge/Website-Visit-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <img src="https://img.shields.io/badge/Website-Visit-315BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
 </a>
 <a href="https://raffxdev.pages.dev">
-  <img src="https://img.shields.io/badge/Portfolio-raffxdev.pages.dev-1D4ED8?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-raffxdev.pages.dev-D9FF58?style=for-the-badge&logo=cloudflarepages&logoColor=171717" alt="Portfolio" />
 </a>
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=rafienterprize&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=rafienterprize&style=flat-square&color=315BFF&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -169,6 +169,6 @@ I enjoy taking ideas from concept to implementation, exploring new tools, and co
 
 <sub>Building, learning, and creating something meaningful.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:123B70,100:0B1020&height=115&section=footer" width="100%" alt="Footer" />
+<img src="https://raffxdev.pages.dev/images/github-footer.svg" width="100%" alt="IRS.DEV Neubrutalism footer" />
 
 </div>
