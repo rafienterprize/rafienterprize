@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raffxdev.pages.dev/images/github-header.svg?v=2" width="100%" alt="RAFXDEV Neubrutalism header" />
+<img src="https://raffxdev.pages.dev/images/github-header.svg?v=3" width="100%" alt="RAFXDEV Neubrutalism header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3000&pause=1100&color=D9FF58&center=true&vCenter=true&width=650&lines=Building+useful+digital+experiences;TypeScript+%7C+Go+%7C+Dart;Web+%7C+Mobile+%7C+Backend+%7C+IoT;Always+learning.+Always+building." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=21&duration=3000&pause=1100&color=D9FF58&center=true&vCenter=true&width=650&lines=Building+useful+digital+experiences;TypeScript+%7C+Go+%7C+Dart;Web+%7C+Mobile+%7C+Backend+%7C+IoT;Always+learning.+Always+building." alt="Animated introduction" />
 
 <br />
 
@@ -133,7 +133,7 @@ I enjoy taking ideas from concept to implementation, exploring new tools, and co
 <br />
 
 <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafienterprize&theme=github_dark" alt="GitHub contribution graph" />
- 
+
 </div>
 
 ---
@@ -169,6 +169,6 @@ I enjoy taking ideas from concept to implementation, exploring new tools, and co
 
 <sub>Building, learning, and creating something meaningful.</sub>
 
-<img src="https://raffxdev.pages.dev/images/github-footer.svg?v=2" width="100%" alt="IRS.DEV Neubrutalism footer" />
+<img src="https://raffxdev.pages.dev/images/github-footer.svg?v=3" width="100%" alt="IRS.DEV Neubrutalism footer" />
 
 </div>
